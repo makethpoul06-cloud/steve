@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Steve.Dev</a>
+        
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        
+        <ul class="nav-menu" id="nav-menu">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+            <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+            <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <header id="home" class="section hero">
+        <div class="container">
+            <h3>Hi, I'm steve.</h3>
+            <p class="subtitle">A full-stack developer focused on building scalable, user-centric applications.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Senior Software Engineer</h3>
+                    <span class="date">Acme Corp | 2025 - Present</span>
+                    <p>Architected a cloud-based SaaS platform serving over 50,000 monthly active users. Mentored junior developers and instituted CI/CD pipelines.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Web Developer</h3>
+                    <span class="date">Tech Innovations | 2025 - 2026</span>
+                    <p>Developed responsive web applications using React and Node.js. Improved overall site performance by 30% through code optimization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h4 class="section-title">Skills & Technologies</h4>
+            <div class="skill-grid">
+                <div class="skill-card"><span class="tech-logo logo-html" aria-hidden="true">t;</span><strong>HTML</strong><span>Semantic structure</span></div>
+                <div class="skill-card"><span class="tech-logo logo-css" aria-hidden="true">#</span><strong>CSS</strong><span>Responsive design</span></div>
+                <div class="skill-card"><span class="tech-logo logo-bootstrap" aria-hidden="true">B</span><strong>Bootstrap</strong><span>UI components</span></div>
+                <div class="skill-card"><span class="tech-logo logo-javascript" aria-hidden="true">JS</span><strong>JavaScript</strong><span>Interactive web apps</span></div>
+                <div class="skill-card"><span class="tech-logo logo-react" aria-hidden="true">;</span><strong>React</strong><span>Modern interfaces</span></div>
+                <div class="skill-card"><span class="tech-logo logo-node" aria-hidden="true">N</span><strong>Node.js</strong><span>Backend services</span></div>
+                <div class="skill-card"><span class="tech-logo logo-mongodb" aria-hidden="true">M</span><strong>MongoDB</strong><span>Document databases</span></div>
+                <div class="skill-card"><span class="tech-logo logo-php" aria-hidden="true">PHP</span><strong>PHP</strong><span>Server-side development</span></div>
+                <div class="skill-card"><span class="tech-logo logo-api" aria-hidden="true">API</span><strong>REST APIs</strong><span>System integration</span></div>
+                <div class="skill-card"><span class="tech-logo logo-git" aria-hidden="true">Git</span><strong>Git</strong><span>Version control</span></div>
+                <div class="skill-card"><span class="tech-logo logo-python" aria-hidden="true">Py</span><strong>Python</strong><span>Automation and data</span></div>
+                <div class="skill-card"><span class="tech-logo logo-ai" aria-hidden="true">AI</span><strong>Artificial Intelligence</strong><span>Smart solutions</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>E-Commerce Dashboard</h3>
+                    <p>A comprehensive admin panel for online retailers. Built with Vue.js, Express, and MongoDB.</p>
+                    <a href="#" class="text-link">DM for more info </a>
+                </div>
+                <div class="project-card">
+                    <h3>Fintech Analytics App</h3>
+                    <p>Real-time data visualization tool for tracking crypto markets using WebSockets and D3.js.</p>
+                    <a href="#" class="text-link">DM for more info </a>
+                </div>
+                <div class="project-card">
+                    <h3>TaskFlow Tool</h3>
+                    <p>A minimalist project management tool aimed at freelance designers. Features drag-and-drop boards.</p>
+                    <a href="#" class="text-link">DM for more info </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container text-center">
+            <h2 class="section-title">Let's Connect</h2>
+            <p>I'm always open to discussing product design work or partnership opportunities.</p>
+            <a href="mailto:hello@example.com" class="btn btn-primary">Send me an Email</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p> 2026 steve.Dev. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function setMenuState(isOpen) {
+            hamburger.classList.toggle('active', isOpen);
+            navMenu.classList.toggle('active', isOpen);
+            hamburger.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        hamburger.addEventListener('click', () => {
+            setMenuState(!navMenu.classList.contains('active'));
+        });
+
+        navLinks.forEach((navLink) => {
+            navLink.addEventListener('click', () => setMenuState(false));
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                setMenuState(false);
+            }
+        });
+    </script>
+</body>
+</html>
