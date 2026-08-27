@@ -163,6 +163,10 @@ body {
 
 .hero .container {
     animation: reveal 700ms ease both;
+    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    column-gap: clamp(40px, 8vw, 120px);
     position: relative;
     z-index: 1;
 }
@@ -188,6 +192,33 @@ body {
     margin-bottom: 24px;
     max-width: 760px;
     text-wrap: balance;
+}
+
+.hero h3 {
+    color: var(--primary);
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    grid-column: 1;
+    letter-spacing: -0.04em;
+    line-height: 0.95;
+    margin-bottom: 24px;
+}
+
+.hero .subtitle,
+.hero .btn {
+    grid-column: 1;
+}
+
+.profile-picture {
+    aspect-ratio: 1;
+    border: 10px solid rgba(255, 255, 255, 0.78);
+    border-radius: 50%;
+    box-shadow: 0 24px 55px rgba(16, 42, 67, 0.22);
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    object-fit: cover;
+    outline: 2px solid var(--secondary);
+    outline-offset: 12px;
+    width: min(100%, 360px);
 }
 
 .subtitle {
@@ -464,6 +495,18 @@ footer {
 
     .hero {
         min-height: 90vh;
+    }
+
+    .hero .container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-picture {
+        align-self: center;
+        margin-top: 58px;
+        width: min(72vw, 290px);
     }
 
     .project-grid {
